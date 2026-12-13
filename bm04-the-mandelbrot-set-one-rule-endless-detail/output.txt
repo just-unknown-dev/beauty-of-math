@@ -1,0 +1,33 @@
+S04 · the rule
+  c = -0.12 + 0.6i: stays (furthest point in 1,000 steps: 0.65 away)
+  c = 0.4 + 0.3i: escapes (first more than 2 away at step 15)
+S05 · the escape line
+  |z14| → |z15| → |z16| → |z17|: 1.79 → 3.64 → 13.2 → 174
+  c = -2: orbit 0, -2, 2, 2, 2 (stays at 2 forever)
+S07 · the heart, again
+  edge at t = 0 (the sharp point): 0.25 + 0.00i
+  edge at t = 1/2 (the neck): -0.75 + 0.00i
+S08 · bulbs and their periods
+  left disc, c = -1: period 2
+  top bulb, c = -0.122561 + 0.744862i: period 3
+  bulb between them, c = -0.504340 + 0.562766i: period 5 (2 + 3)
+S09 · into seahorse valley
+  readout at the end: ×484,000,000
+  view width at the end: 7.45e-9
+  whole set on a 30 cm screen: 99,600 km = 7.8 Earths
+S10 · a copy of everything
+  nucleus (period 156): -0.74364593686659708 + 0.13182434454981595i
+  |z156|, back at 0: 1e-12
+  closest earlier return: |z117| = 0.0048
+  size: 2.068e-9 of the whole set = 484 million times smaller
+  turned: 34.6°
+  standard size estimate: 479 million times smaller
+  from its period-468 bulb: 481 million times smaller
+S13 · hidden π
+  c = -3/4 + 0.1i: 33 steps (× ε = 3.3)
+  c = -3/4 + 0.01i: 315 steps (× ε = 3.15)
+  c = -3/4 + 0.0001i: 31,417 steps (× ε = 3.1417)
+  c = -3/4 + 0.000001i: 3,141,593 steps (× ε = 3.141593)
+  c = 1/4 + 0.00000001: 31,414 steps (× √ε = 3.1414)
+S15 · next: the logistic map
+  r = 3: c = -0.75
