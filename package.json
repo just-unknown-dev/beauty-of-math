@@ -1,0 +1,9 @@
+{
+  "name": "beauty-of-math",
+  "private": true,
+  "description": "The code behind Beauty of Math, the maths-as-pictures series on the Just Known YouTube channel.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.6"
+  }
+}
