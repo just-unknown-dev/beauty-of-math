@@ -1,0 +1,32 @@
+S04 · watching it settle
+  r = 2.8, x = 0.2, then: 0.448, 0.692, 0.596, 0.674, …
+  steady state 1 - 1/r: 0.643
+S05 · why it settles
+  slope at r = 2.8: -0.8 (each gap × 0.8, flipped)
+  slope at r = 3: -1.0
+S06 · two values
+  r = 3.2 (period 2): 0.513, 0.799
+S07 · doubling, and doubling
+  r = 3.5 (period 4): 0.875, 0.383, 0.827, 0.501
+  r = 3.56: period 8
+  doublings at r: 3.0000, 3.4495, 3.5441, 3.5644, 3.5688, …
+  they pile up at: 3.5699
+S09 · chaos
+  difference in years 18, 20, 22: 0.028, 0.110, 0.388
+  first year more than 0.1 apart: 20
+  Lyapunov exponent: 0.6931 (ln 2 = 0.6931)
+  average stretch per year: × 2.000
+S10 · chaos is doubling
+  4x(1 - x) against sin²(2θ), 1,000 angles: largest difference 6e-16
+  20 binary digits: 1 part in 1,048,576
+S11 · windows of order
+  window opens at 1 + √8: 3.8284
+  r = 3.835 (period 3): 0.152, 0.495, 0.959
+S12 · Feigenbaum's number
+  gaps: 0.449, 0.095, 0.020, 0.0044
+  gap ratios: 4.751, 4.656, 4.668, 4.669 → δ = 4.6692
+  sine map gap ratios: 4.471, 4.629, 4.661, 4.667
+  the forks' height ratio α: 2.503
+S13 · inside the Mandelbrot set
+  r → c: 1 → 0.25, 3 → -0.75, 1 + √6 → -1.25, 3.5441 → -1.368, 1 + √8 → -1.75, 4 → -2
+  heart and bulb widths shrink by: 2.00, 4.23, 4.55, 4.65, 4.66 → 4.669
