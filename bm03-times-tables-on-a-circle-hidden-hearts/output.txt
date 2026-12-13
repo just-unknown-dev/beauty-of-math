@@ -1,0 +1,32 @@
+S03 · ten points, each number to its double
+  1 × 2 = 2 · 2 × 2 = 4 · 3 × 2 = 6 · 4 × 2 = 8
+  5 × 2 = 10 → 0 · 6 × 2 = 12 → 2 · 7 × 2 = 14 → 4 · 8 × 2 = 16 → 6 · 9 × 2 = 18 → 8
+S04 · clock arithmetic
+  14 ÷ 10 = 1, remainder 4; on ten points, 14 lands on 4
+  10 o'clock + 4 hours = 2 o'clock
+S06 · why a heart: the pivot
+  the pivot sits 0.333 of the way along, from the slow end (a third)
+  sideways speed: pivot 0.000, midpoint up to 0.50
+S07 · two coins, two circles
+  coins: fixed 0.333, rolling 0.333 (equal, ⅓ of the big circle)
+  the rolling coin spins 2 times per trip; its pen is on the heart (gap 0.000)
+  two circles: speed 1 size 0.667, speed 2 size 0.333 (size ratio 0.5: half)
+S08 · turn the knob: cusps, and where they sit (fraction of the radius)
+  ×2: 1 at 0.333 · ×3: 2 at 0.500 · ×4: 3 at 0.600 · ×5: 4 at 0.667
+  rolling coin: ×3 1/2 the size · ×4 1/3 the size
+S09 · light in a cup
+  light at 0: the ray to 25 bounces to 50; every ray to n bounces to 2n (miss 0.000)
+  sunlight from the left: every ray that hits n bounces on to 3n (miss 0.000)
+S10 · hearing the hearts: traced 220× per second
+  ×2: 220 + 440 Hz (an octave) · ×3: 220 + 660 Hz (an octave and a fifth) · ×4: 220 + 880 Hz (two octaves)
+  660 Hz ≈ E5 = 659.26 Hz
+S11 · in between, and big multipliers
+  ×2.5: 29 × 2.5 = 72.5, halfway between points 72 and 73 (0.016 and 0.016 from each)
+  ×67: 3 × 67 = 201 → 1; ×67 and ×3 draw the same lines: yes (197 distinct, 2 of them zero length)
+  ×102: even n go to 2n (100 of 100), odd n to 2n + 100, opposite (100 of 100)
+S12 · a famous heart: the Mandelbrot set
+  main body: circles 0.5 at speed 1, 0.25 at speed 2; its cusp at c = 0.25
+  squaring doubles the angle: 40° → 80°
+  ×2 heart on radius ¾, point 0 at c = −¾, against the main body: gap 0.000
+S13 · cardioid microphone, (1 + cos θ)/2
+  front 1.00 · side 0.50 · behind 0.00
