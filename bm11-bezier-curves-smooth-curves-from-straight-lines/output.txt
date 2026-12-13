@@ -1,0 +1,36 @@
+S01, S12 · the Noto Serif g
+  3 outlines, 85 points (29 on the outline, 56 off), 56 three-point curves, 2 straight lines
+  each as a four-point curve: largest gap 0.000 font units (the same curve)
+S03 · one slider
+  t = 0.3: 70% of P0 + 30% of P1
+S04 · three points
+  at t = ½: (960, 550), half way from the middle of P0P2 (960, 860) up to P1 (960, 240)
+  the line between the sliders touches the curve (15 values of t): yes
+S05 · four points (the running example, t = 0.3)
+  first slides: (0.110, 0.390), (0.430, 0.920), (0.880, 0.625)
+  second slides: (0.206, 0.549), (0.565, 0.831); the point: (0.314, 0.634)
+  leaves P0 at (0.60, 2.40) = 3 × (P1 − P0); arrives at P3 at (0.30, −2.25)
+S06 · handles
+  S bends back at t = 0.50; loop crosses itself at t = 0.19 and 0.81; cusp: speed 0 at t = ½
+S07 · the recipe
+  weights at t = 0.3: 0.343, 0.441, 0.189, 0.027 (sum 1.000)
+  Pascal's triangle: 1 1 / 1 2 1 / 1 3 3 1 / 1 4 6 4 1
+S08 · a tilted board
+  slot chances at t = ½: 1/8, 3/8, 3/8, 1/8
+  200 balls: 71/71/50/8; average 0.051 from the curve point
+  2,000 balls: 680/874/387/59; average 0.005 from the curve point
+S09 · the cage
+  inside its cage (running example, arch, S, loop, cusp): yes; moved points → moved curve: exact
+S10 · cut in half
+  left half: (0.05, 0.15) (0.15, 0.55) (0.35, 0.725) (0.5375, 0.70625)
+  right half: (0.5375, 0.70625) (0.725, 0.6875) (0.9, 0.475) (0.95, 0.1)
+  largest gap, 1,920 px wide, for 1, 2, 4, 8, 16, 32 pieces: 647, 138, 35, 8.8, 2.2, 0.55 px
+  each cut: ÷4.7, ÷3.9, ÷4.0, ÷4.0, ÷4.0; 32 pieces: 96 straight lines, at most 0.55 px off
+S11 · almost a circle
+  handles κ = 0.5523 × radius; radius at each quarter's midpoint: 1.000000
+  bulges out by at most 0.027% (at 19.4° and 70.6° of each quarter)
+  radius 1,920 px → off by 0.52 px
+S14 · ease
+  cubic-bezier(0.25, 0.1, 0.25, 1): 41% done at a quarter of the time, 80% at half
+S15 · next: the cycloid
+  the cycloid arrives in 84% of the straight ramp's time
