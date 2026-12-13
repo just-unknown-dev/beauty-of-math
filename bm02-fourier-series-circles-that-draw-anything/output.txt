@@ -1,0 +1,20 @@
+S01 · the cold open
+  π: the 200 biggest of its 1,023 circles · last episode's curve: 4 circles
+S05 · shifted half a cycle and flipped: largest change (so the even waves come out 0)
+  square wave 0.000 · sin t 0.000 · sin 3t 0.000 · sin 2t 2.000
+S07 · the overshoot next to a jump
+  peak: 50 terms 1.179 · 250 terms 1.179 · 1000 terms 1.179
+  overshoot: 8.95% of the jump (about nine percent)
+  π has no jump, so its ripples fade (biggest miss): 20 circles 0.112 · 50 circles 0.044 · 200 circles 0.0094
+S09 · finding the circles
+  π sampled as 1,024 points along one pen stroke
+  spun back at speed 2 and averaged: size 0.32, angle 161° (dft: 0.32, 161°)
+  biggest circles: speed 1 0.488 · speed 2 0.320 · speed −2 0.292
+S10 · building π: biggest miss from the path
+  1 → 1.128 · 3 → 0.708 · 8 → 0.275 · 20 → 0.112 · 200 → 0.0094
+S11 · hearing the circles: π traced 220× per second
+  2 laps of π = 9.1 ms of sound
+  bars: 220 Hz 0.52 · 440 Hz 0.43 · 660 Hz 0.29 · 880 Hz 0.14 …
+S12 · last episode, in circles: x = sin 3t, y = sin 2t
+  speed +3: 0.5 · speed −3: 0.5 · speed +2: 0.5 · speed −2: 0.5
+  every other circle: at most 3e-15 (zero up to rounding)
