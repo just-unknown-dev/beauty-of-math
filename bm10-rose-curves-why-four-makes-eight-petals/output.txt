@@ -1,0 +1,35 @@
+S01 · petals for k = 1…8
+  k = 1, 2, 3, 4, 5, 6, 7, 8 → 1, 4, 3, 8, 5, 12, 7, 16 petals
+S04–S05 · k = 3
+  each petal: 180°/k = 60° wide
+  first half turn (θ −30°…150°): tips at 0° fwd, 240° back, 120° fwd
+  second half turn (θ 150°…330°): tips at 0° back, 240° fwd, 120° back
+  petals after half a turn: 3, after a full turn: 3
+S06 · k = 4
+  each petal: 45° wide
+  forward petals at 0°, 90°, 180°, 270°; backward at 225°, 315°, 45°, 135°
+  petals after a full turn: 8
+  a dip + 180°: k = 3 → cos = 1 (a peak), k = 4 → cos = −1 (a dip)
+S07 · fractions
+  3/2 → 6 petals, closes after 2 turns
+  5/3 → 5 petals, closes after 1.5 turns
+  7/4 → 14 petals, closes after 4 turns
+S08 · never closing
+  √2 = 1.41421…
+  ≈ 7/5 = 1.4: 7 petals, 2.5 turns; √2 then misses by 0.025 (about 1/40)
+  ≈ 41/29 = 1.41379: 41 petals, 14.5 turns; √2 then misses by 0.0007
+S09 · two circles
+  k = 3: arrows ×4 forward, ×2 backward; k = 4: ×5, ×3
+  k = 3, lined up at θ = 0°: distance 1; opposite at θ = 30°: distance 0
+S10 · a wheel in a ring
+  k = 3: wheel 2/3 of the ring (64 teeth), pen halfway out, 2 laps
+  k = 4: wheel 5/8 of the ring (60 teeth), pen 3/5 out, 5 laps
+  k = 3: pen to wheel centre 0.333 = wheel centre to middle 0.333
+  k = 3: rose 2/3 the ring's size; at θ = 30° the pen is 0.000 from the middle
+S11 · half the slice
+  k = 4 petal: π/16 = 0.196 = ½ × slice π/8 (0.393)
+  ½ ∫ r² dθ over that petal: 0.196; cos² averages 0.500 over a wave
+  even: 8 × 0.196 = 1.571; k = 2, 4, 6, 20 cover 50.0%, 50.0%, 50.0%, 50.0%
+  odd: 3 × 0.262 = 0.785; k = 3, 5, 7 cover 25.0%, 25.0%, 25.0%
+S12 · Maurer rose
+  n = 6 (12 petals), d = 71°: 361 points, 360 jumps
