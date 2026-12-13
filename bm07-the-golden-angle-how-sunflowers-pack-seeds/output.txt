@@ -1,0 +1,32 @@
+S01 · the turn between seeds
+  golden angle: 137.5° (137.50776°)
+S05 · turn the knob
+  straight spokes: 180° = 1/2 turn → 2, 120° = 1/3 turn → 3, 90° = 1/4 turn → 4, 144° = 2/5 turn → 5
+S06 · close to a fraction
+  137.0°: nearest neighbours 21 apart; 21 × 137.0° = 7.99 turns
+  138.2°: nearest neighbours 13 apart; 13 × 138.2° = 4.99 turns
+  the golden angle looks like: 1/3 = 120°, 2/5 = 144°, 3/8 = 135°, 5/13 = 138.5°
+S07 · continued fractions
+  π: [3; 7, 15, 1, 292, …]
+  22/7, 355/113, π: 3.1428571, 3.1415929, 3.1415927
+  φ = 1.6180340: [1; 1, 1, 1, 1, 1, 1, 1, …]
+  the turn split: 222.5° ÷ 137.5° = 1.618
+S08 · counting spirals (1,000 seeds)
+  spirals: rim 55 and 89; further in 34 and 55; then 21 and 34; near the center 8 and 13
+  Fibonacci: 1 1 2 3 5 8 13 21 34 55 89
+  ratios: 2, 1.5, 1.667, 1.6, 1.625, 1.615, 1.619 … → φ = 1.618
+  seed 412's nearest neighbour: 467 (55 apart)
+S09 · room for every seed (closest pair, share of the honeycomb spacing)
+  137.5°: 0.84 (seeds 1 and 4)
+  137.3°: 0.58
+  137.7°: 0.54
+  the curve from 135° to 140° (every 0.005°) peaks at: 137.51°
+S10 · how a plant finds it
+  first buds (fast drift): 180° apart
+  the angle between buds settles: one bud → 137.5°, two at 180° → 137.5°, three at 120° → 137.5° (137.47°)
+S11 · a long history
+  Bravais, 1837: 137° 30′ 28″
+S12 · not everything is golden
+  golden spiral: ×6.85 per turn
+S14 · draw it yourself
+  the angle: 137.508°
